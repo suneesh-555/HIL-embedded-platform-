@@ -1,0 +1,4 @@
+source;share/hil_embedded_platform/local_setup.bash
+source;share/hil_embedded_platform/local_setup.dsv
+source;share/hil_embedded_platform/local_setup.sh
+source;share/hil_embedded_platform/local_setup.zsh

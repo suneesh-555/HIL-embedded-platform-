@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-76549c3fd4398f69b258.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "hil_embedded_platform",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "hil_embedded_platform_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hil_embedded_platform_uninstall-7f9a9fc50235f91bd292.json",
+					"name" : "hil_embedded_platform_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "udp_bridge::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-udp_bridge-ec759222f2839c05b407.json",
+					"name" : "udp_bridge",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "udp_bridge_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-udp_bridge_node-ac69674b995220e77781.json",
+					"name" : "udp_bridge_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c93078741b8c70009152.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/suneesh/hil_platform_ws/build/hil_embedded_platform",
+		"source" : "/home/suneesh/hil_platform_ws/src/hil_embedded_platform"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

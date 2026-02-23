@@ -1,0 +1,250 @@
+[0.000000] (-) TimerEvent: {}
+[0.000373] (hil_embedded_platform) JobQueued: {'identifier': 'hil_embedded_platform', 'dependencies': OrderedDict()}
+[0.000403] (hil_embedded_platform) JobStarted: {'identifier': 'hil_embedded_platform'}
+[0.008647] (hil_embedded_platform) JobProgress: {'identifier': 'hil_embedded_platform', 'progress': 'cmake'}
+[0.008998] (hil_embedded_platform) Command: {'cmd': ['/usr/bin/cmake', '/home/suneesh/hil_platform_ws/src/hil_embedded_platform', '-DCMAKE_INSTALL_PREFIX=/home/suneesh/hil_platform_ws/install/hil_embedded_platform'], 'cwd': '/home/suneesh/hil_platform_ws/build/hil_embedded_platform', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'suneesh'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/suneesh'), ('OLDPWD', '/home/suneesh/hil_platform_ws/src/hil_embedded_platform'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2561'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'suneesh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'suneesh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/suneesh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/suneesh-G3-3590:@/tmp/.ICE-unix/2534,unix/suneesh-G3-3590:/tmp/.ICE-unix/2534'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/511ab531_fc10_49ab_80d9_2c7e537769c4'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.104'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/suneesh/hil_platform_ws/build/hil_embedded_platform'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099861] (-) TimerEvent: {}
+[0.173214] (hil_embedded_platform) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.200073] (-) TimerEvent: {}
+[0.300477] (-) TimerEvent: {}
+[0.341831] (hil_embedded_platform) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.354561] (hil_embedded_platform) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.400550] (-) TimerEvent: {}
+[0.421213] (hil_embedded_platform) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.427992] (hil_embedded_platform) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.428404] (hil_embedded_platform) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.429094] (hil_embedded_platform) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.434260] (hil_embedded_platform) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.500667] (-) TimerEvent: {}
+[0.505772] (hil_embedded_platform) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.513712] (hil_embedded_platform) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.514004] (hil_embedded_platform) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.514394] (hil_embedded_platform) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.522207] (hil_embedded_platform) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.600755] (-) TimerEvent: {}
+[0.660358] (hil_embedded_platform) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.700835] (-) TimerEvent: {}
+[0.763290] (hil_embedded_platform) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.800942] (-) TimerEvent: {}
+[0.814922] (hil_embedded_platform) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.820691] (hil_embedded_platform) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.831770] (hil_embedded_platform) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.848736] (hil_embedded_platform) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.867315] (hil_embedded_platform) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.901021] (-) TimerEvent: {}
+[0.939380] (hil_embedded_platform) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.943625] (hil_embedded_platform) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.001147] (-) TimerEvent: {}
+[1.032407] (hil_embedded_platform) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.059101] (hil_embedded_platform) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.099089] (hil_embedded_platform) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.101244] (-) TimerEvent: {}
+[1.111604] (hil_embedded_platform) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.187665] (hil_embedded_platform) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.188166] (hil_embedded_platform) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.201354] (-) TimerEvent: {}
+[1.260316] (hil_embedded_platform) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.261354] (hil_embedded_platform) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.301421] (-) TimerEvent: {}
+[1.336196] (hil_embedded_platform) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.18 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[1.370715] (hil_embedded_platform) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.386855] (hil_embedded_platform) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.401489] (-) TimerEvent: {}
+[1.408314] (hil_embedded_platform) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.428570] (hil_embedded_platform) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[1.501589] (-) TimerEvent: {}
+[1.510364] (hil_embedded_platform) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.524364] (hil_embedded_platform) StdoutLine: {'line': b'-- Generating done\n'}
+[1.529278] (hil_embedded_platform) StdoutLine: {'line': b'-- Build files have been written to: /home/suneesh/hil_platform_ws/build/hil_embedded_platform\n'}
+[1.539601] (hil_embedded_platform) CommandEnded: {'returncode': 0}
+[1.540106] (hil_embedded_platform) JobProgress: {'identifier': 'hil_embedded_platform', 'progress': 'build'}
+[1.541356] (hil_embedded_platform) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/suneesh/hil_platform_ws/build/hil_embedded_platform', '--', '-j8', '-l8'], 'cwd': '/home/suneesh/hil_platform_ws/build/hil_embedded_platform', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'suneesh'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/suneesh'), ('OLDPWD', '/home/suneesh/hil_platform_ws/src/hil_embedded_platform'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2561'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'suneesh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'suneesh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/suneesh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/suneesh-G3-3590:@/tmp/.ICE-unix/2534,unix/suneesh-G3-3590:/tmp/.ICE-unix/2534'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/511ab531_fc10_49ab_80d9_2c7e537769c4'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.104'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/suneesh/hil_platform_ws/build/hil_embedded_platform'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.584672] (hil_embedded_platform) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/udp_bridge.dir/src/pc_nodes/udp_bridge.cpp.o\x1b[0m\n'}
+[1.601671] (-) TimerEvent: {}
+[1.701956] (-) TimerEvent: {}
+[1.802214] (-) TimerEvent: {}
+[1.902488] (-) TimerEvent: {}
+[2.002728] (-) TimerEvent: {}
+[2.102975] (-) TimerEvent: {}
+[2.203268] (-) TimerEvent: {}
+[2.303495] (-) TimerEvent: {}
+[2.403741] (-) TimerEvent: {}
+[2.504006] (-) TimerEvent: {}
+[2.604260] (-) TimerEvent: {}
+[2.704446] (-) TimerEvent: {}
+[2.804697] (-) TimerEvent: {}
+[2.904985] (-) TimerEvent: {}
+[3.005240] (-) TimerEvent: {}
+[3.105426] (-) TimerEvent: {}
+[3.205670] (-) TimerEvent: {}
+[3.305924] (-) TimerEvent: {}
+[3.406180] (-) TimerEvent: {}
+[3.506428] (-) TimerEvent: {}
+[3.606702] (-) TimerEvent: {}
+[3.706929] (-) TimerEvent: {}
+[3.807190] (-) TimerEvent: {}
+[3.907449] (-) TimerEvent: {}
+[4.007706] (-) TimerEvent: {}
+[4.107976] (-) TimerEvent: {}
+[4.208273] (-) TimerEvent: {}
+[4.308498] (-) TimerEvent: {}
+[4.408760] (-) TimerEvent: {}
+[4.508979] (-) TimerEvent: {}
+[4.609231] (-) TimerEvent: {}
+[4.709495] (-) TimerEvent: {}
+[4.809712] (-) TimerEvent: {}
+[4.909975] (-) TimerEvent: {}
+[5.010232] (-) TimerEvent: {}
+[5.110419] (-) TimerEvent: {}
+[5.210695] (-) TimerEvent: {}
+[5.310957] (-) TimerEvent: {}
+[5.411198] (-) TimerEvent: {}
+[5.511419] (-) TimerEvent: {}
+[5.611664] (-) TimerEvent: {}
+[5.711927] (-) TimerEvent: {}
+[5.812145] (-) TimerEvent: {}
+[5.912373] (-) TimerEvent: {}
+[6.012598] (-) TimerEvent: {}
+[6.112811] (-) TimerEvent: {}
+[6.213074] (-) TimerEvent: {}
+[6.313328] (-) TimerEvent: {}
+[6.413561] (-) TimerEvent: {}
+[6.513781] (-) TimerEvent: {}
+[6.614018] (-) TimerEvent: {}
+[6.714278] (-) TimerEvent: {}
+[6.814515] (-) TimerEvent: {}
+[6.914772] (-) TimerEvent: {}
+[7.015071] (-) TimerEvent: {}
+[7.115379] (-) TimerEvent: {}
+[7.215634] (-) TimerEvent: {}
+[7.315917] (-) TimerEvent: {}
+[7.416150] (-) TimerEvent: {}
+[7.516399] (-) TimerEvent: {}
+[7.616641] (-) TimerEvent: {}
+[7.716900] (-) TimerEvent: {}
+[7.817135] (-) TimerEvent: {}
+[7.917403] (-) TimerEvent: {}
+[8.017645] (-) TimerEvent: {}
+[8.117891] (-) TimerEvent: {}
+[8.218240] (-) TimerEvent: {}
+[8.318798] (-) TimerEvent: {}
+[8.419050] (-) TimerEvent: {}
+[8.519300] (-) TimerEvent: {}
+[8.619527] (-) TimerEvent: {}
+[8.719768] (-) TimerEvent: {}
+[8.820017] (-) TimerEvent: {}
+[8.920277] (-) TimerEvent: {}
+[9.020500] (-) TimerEvent: {}
+[9.120743] (-) TimerEvent: {}
+[9.220996] (-) TimerEvent: {}
+[9.321245] (-) TimerEvent: {}
+[9.421437] (-) TimerEvent: {}
+[9.521717] (-) TimerEvent: {}
+[9.621965] (-) TimerEvent: {}
+[9.722216] (-) TimerEvent: {}
+[9.822432] (-) TimerEvent: {}
+[9.922677] (-) TimerEvent: {}
+[10.022976] (-) TimerEvent: {}
+[10.123226] (-) TimerEvent: {}
+[10.223453] (-) TimerEvent: {}
+[10.323678] (-) TimerEvent: {}
+[10.423959] (-) TimerEvent: {}
+[10.524211] (-) TimerEvent: {}
+[10.624503] (-) TimerEvent: {}
+[10.724747] (-) TimerEvent: {}
+[10.824976] (-) TimerEvent: {}
+[10.925226] (-) TimerEvent: {}
+[11.025428] (-) TimerEvent: {}
+[11.125668] (-) TimerEvent: {}
+[11.225907] (-) TimerEvent: {}
+[11.326164] (-) TimerEvent: {}
+[11.426436] (-) TimerEvent: {}
+[11.526667] (-) TimerEvent: {}
+[11.626956] (-) TimerEvent: {}
+[11.727207] (-) TimerEvent: {}
+[11.827427] (-) TimerEvent: {}
+[11.927673] (-) TimerEvent: {}
+[12.027940] (-) TimerEvent: {}
+[12.128203] (-) TimerEvent: {}
+[12.179011] (hil_embedded_platform) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX shared library libudp_bridge.so\x1b[0m\n'}
+[12.228331] (-) TimerEvent: {}
+[12.328568] (-) TimerEvent: {}
+[12.428819] (-) TimerEvent: {}
+[12.529071] (-) TimerEvent: {}
+[12.629324] (-) TimerEvent: {}
+[12.729557] (-) TimerEvent: {}
+[12.810227] (hil_embedded_platform) StdoutLine: {'line': b'[ 50%] Built target udp_bridge\n'}
+[12.827877] (hil_embedded_platform) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/udp_bridge_node.dir/src/pc_nodes/udp_bridge_node.cpp.o\x1b[0m\n'}
+[12.829659] (-) TimerEvent: {}
+[12.929878] (-) TimerEvent: {}
+[13.030131] (-) TimerEvent: {}
+[13.130419] (-) TimerEvent: {}
+[13.230667] (-) TimerEvent: {}
+[13.330925] (-) TimerEvent: {}
+[13.431178] (-) TimerEvent: {}
+[13.531418] (-) TimerEvent: {}
+[13.631668] (-) TimerEvent: {}
+[13.731955] (-) TimerEvent: {}
+[13.832217] (-) TimerEvent: {}
+[13.932417] (-) TimerEvent: {}
+[14.032661] (-) TimerEvent: {}
+[14.132918] (-) TimerEvent: {}
+[14.233170] (-) TimerEvent: {}
+[14.333437] (-) TimerEvent: {}
+[14.433682] (-) TimerEvent: {}
+[14.533928] (-) TimerEvent: {}
+[14.634213] (-) TimerEvent: {}
+[14.734502] (-) TimerEvent: {}
+[14.834768] (-) TimerEvent: {}
+[14.935022] (-) TimerEvent: {}
+[15.035297] (-) TimerEvent: {}
+[15.135522] (-) TimerEvent: {}
+[15.235742] (-) TimerEvent: {}
+[15.336022] (-) TimerEvent: {}
+[15.436240] (-) TimerEvent: {}
+[15.509611] (hil_embedded_platform) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable udp_bridge_node\x1b[0m\n'}
+[15.536371] (-) TimerEvent: {}
+[15.636637] (-) TimerEvent: {}
+[15.736874] (-) TimerEvent: {}
+[15.745808] (hil_embedded_platform) StdoutLine: {'line': b'[100%] Built target udp_bridge_node\n'}
+[15.755893] (hil_embedded_platform) CommandEnded: {'returncode': 0}
+[15.756479] (hil_embedded_platform) JobProgress: {'identifier': 'hil_embedded_platform', 'progress': 'install'}
+[15.764213] (hil_embedded_platform) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/suneesh/hil_platform_ws/build/hil_embedded_platform'], 'cwd': '/home/suneesh/hil_platform_ws/build/hil_embedded_platform', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'suneesh'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/suneesh'), ('OLDPWD', '/home/suneesh/hil_platform_ws/src/hil_embedded_platform'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2561'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'suneesh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'suneesh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/suneesh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/suneesh-G3-3590:@/tmp/.ICE-unix/2534,unix/suneesh-G3-3590:/tmp/.ICE-unix/2534'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/511ab531_fc10_49ab_80d9_2c7e537769c4'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.104'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/suneesh/hil_platform_ws/build/hil_embedded_platform'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[15.771946] (hil_embedded_platform) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.772247] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/lib/libudp_bridge.so\n'}
+[15.780045] (hil_embedded_platform) StdoutLine: {'line': b'-- Set runtime path of "/home/suneesh/hil_platform_ws/install/hil_embedded_platform/lib/libudp_bridge.so" to ""\n'}
+[15.780290] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/lib/hil_embedded_platform/udp_bridge_node\n'}
+[15.780712] (hil_embedded_platform) StdoutLine: {'line': b'-- Set runtime path of "/home/suneesh/hil_platform_ws/install/hil_embedded_platform/lib/hil_embedded_platform/udp_bridge_node" to ""\n'}
+[15.780851] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//launch\n'}
+[15.781010] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//launch/hil_simulation.launch.py\n'}
+[15.781215] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//config\n'}
+[15.781370] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//config/rviz\n'}
+[15.781544] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//worlds\n'}
+[15.781687] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//worlds/simple_robot.urdf\n'}
+[15.781832] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//firmware\n'}
+[15.782062] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//firmware/esp32\n'}
+[15.782212] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//firmware/esp32/main\n'}
+[15.782365] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//firmware/esp32/main/hil_controller.c\n'}
+[15.782516] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//firmware/esp32/components\n'}
+[15.782633] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform//firmware/stm32\n'}
+[15.782760] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/include/hil_embedded_platform\n'}
+[15.782897] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/include/hil_embedded_platform/hil_embedded_platform\n'}
+[15.783042] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/include/hil_embedded_platform/hil_embedded_platform/udp_bridge.hpp\n'}
+[15.783181] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/ament_index/resource_index/package_run_dependencies/hil_embedded_platform\n'}
+[15.783294] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/ament_index/resource_index/parent_prefix_path/hil_embedded_platform\n'}
+[15.783428] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/environment/ament_prefix_path.sh\n'}
+[15.783557] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/environment/ament_prefix_path.dsv\n'}
+[15.783698] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/environment/path.sh\n'}
+[15.783831] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/environment/path.dsv\n'}
+[15.783958] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/local_setup.bash\n'}
+[15.784121] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/local_setup.sh\n'}
+[15.784274] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/local_setup.zsh\n'}
+[15.784448] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/local_setup.dsv\n'}
+[15.784568] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/package.dsv\n'}
+[15.784718] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/ament_index/resource_index/packages/hil_embedded_platform\n'}
+[15.784880] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/cmake/hil_embedded_platformConfig.cmake\n'}
+[15.785047] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/cmake/hil_embedded_platformConfig-version.cmake\n'}
+[15.785199] (hil_embedded_platform) StdoutLine: {'line': b'-- Installing: /home/suneesh/hil_platform_ws/install/hil_embedded_platform/share/hil_embedded_platform/package.xml\n'}
+[15.787158] (hil_embedded_platform) CommandEnded: {'returncode': 0}
+[15.807636] (hil_embedded_platform) JobEnded: {'identifier': 'hil_embedded_platform', 'rc': 0}
+[15.808197] (-) EventReactorShutdown: {}
